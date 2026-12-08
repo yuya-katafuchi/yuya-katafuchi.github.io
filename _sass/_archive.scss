@@ -282,6 +282,13 @@
   border-radius: 4px;
 }
 
+.publication-entry__image--landscape img {
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center 60%;
+}
+
 @media (max-width: 768px) {
   .publication-entry--with-image {
     grid-template-columns: 1fr;
