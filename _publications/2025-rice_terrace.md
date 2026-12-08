@@ -6,7 +6,7 @@ date: 2025-01-02
 year: 2025
 image: /images/publications/2025-sakamoto-rice-terraces.jpg
 image_alt: "2025年の論文の調査地、宮崎県日南市の坂元棚田"
-image_crop: landscape
+image_crop: square
 paperurl: https://www.jstage.jst.go.jp/article/jrps/5/1/5_17/_article/-char/ja/
 authors: "楠戸建, 國井大輔, 小松悟朗, **片渕結矢**. (Kusudo, T., Kunii, D., Komatsu, G., & **Katafuchi, Y.**)"
 journal: "<i>農村計画学会論文集 (Journal of Rural Planning Studies)</i>, 5(1), 17-24."

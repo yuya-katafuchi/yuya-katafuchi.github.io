@@ -46,7 +46,7 @@ Press:
 </div>
 
 {% if post.image %}
-<div class="publication-entry__image{% if post.image_crop == 'landscape' %} publication-entry__image--landscape{% endif %}">
+<div class="publication-entry__image{% if post.image_crop == 'square' %} publication-entry__image--square{% endif %}">
 <img src="{{ post.image | prepend: base_path }}" alt="{{ post.image_alt | default: post.title | escape }}">
 </div>
 {% endif %}
