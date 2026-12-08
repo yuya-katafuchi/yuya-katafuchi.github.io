@@ -25,6 +25,12 @@ author_profile: true
 {{ post.journal | markdownify | remove: '<p>' | remove: '</p>' }}
 </p>
 
+{% if post.award %}
+<p class="publication-entry__sub">
+<strong><a href="{{ post.award_url }}">{{ post.award | escape }}</a></strong>
+</p>
+{% endif %}
+
 {% if post.japanese_title %}
 <p class="publication-entry__sub">
 <a href="{{ post.japanese_url }}">{{ post.japanese_title }}</a>
